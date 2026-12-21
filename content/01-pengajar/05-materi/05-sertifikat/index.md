@@ -28,5 +28,3 @@ Angka 1–4 menunjukkan judul aktivitas, **Nama**, **Deskripsi**, dan bagian **O
 - Tanggal, nomor sertifikat, dan nama pelatihan benar.
 - Kode verifikasi, jika ada, berfungsi.
 - Sertifikat bisa diunduh dari akun peserta.
-
-! **Jangan mengubah template global** tanpa izin admin. Sertifikat resmi dapat diterbitkan melalui **SemestaBangkom**; koordinasikan dengan panitia agar tidak dobel.
