@@ -7,13 +7,20 @@ meta:
   walkthrough: true
   owner: admin
   author: 'BPSDM Provinsi Jawa Timur'
-  modified: "2026-12-02"
+  modified: "2026-12-31"
   created: "2026-12-02"
   time: "05-00-00"
   hide: false
   noindex: false
   contains: ""
   template: ''
+  videos:
+    - title: "Membuat grup peserta"
+      url: "media/live/video-tutorial/05-membuat-grup-peserta.mp4"
+      poster: "media/live/video-tutorial/05-membuat-grup-peserta.webp"
+      duration: "46 detik"
+      width: 1920
+      height: 1080
   tags:
     - "Panduan pengajar"
     - "Grup"

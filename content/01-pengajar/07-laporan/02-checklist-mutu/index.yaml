@@ -6,13 +6,20 @@ meta:
   heroeyebrow: "Sebelum dibuka"
   owner: admin
   author: 'BPSDM Provinsi Jawa Timur'
-  modified: "2026-12-02"
+  modified: "2026-12-31"
   created: "2026-12-02"
   time: "05-00-00"
   hide: false
   noindex: false
   contains: ""
   template: ''
+  videos:
+    - title: "Verifikasi akhir dan penutup"
+      url: "media/live/video-tutorial/11-verifikasi-akhir-dan-penutup.mp4"
+      poster: "media/live/video-tutorial/11-verifikasi-akhir-dan-penutup.webp"
+      duration: "37 detik"
+      width: 1920
+      height: 1080
   tags:
     - "Panduan pengajar"
     - "Checklist"

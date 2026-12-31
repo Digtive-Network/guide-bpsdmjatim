@@ -7,13 +7,20 @@ meta:
   walkthrough: true
   owner: admin
   author: 'BPSDM Provinsi Jawa Timur'
-  modified: "2026-12-02"
+  modified: "2026-12-31"
   created: "2026-12-02"
   time: "05-00-00"
   hide: false
   noindex: false
   contains: ""
   template: ''
+  videos:
+    - title: "Menambahkan presensi dan sesi"
+      url: "media/live/video-tutorial/06-menambahkan-presensi-dan-sesi.mp4"
+      poster: "media/live/video-tutorial/06-menambahkan-presensi-dan-sesi.webp"
+      duration: "76 detik"
+      width: 1920
+      height: 1080
   tags:
     - "Panduan pengajar"
     - "Presensi"

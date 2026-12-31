@@ -7,13 +7,26 @@ meta:
   walkthrough: true
   owner: admin
   author: 'BPSDM Provinsi Jawa Timur'
-  modified: "2026-12-02"
+  modified: "2026-12-31"
   created: "2026-12-02"
   time: "05-00-00"
   hide: false
   noindex: false
   contains: ""
   template: ''
+  videos:
+    - title: "Membuat sertifikat dan batasan akses"
+      url: "media/live/video-tutorial/10-membuat-sertifikat-dan-batasan-akses.mp4"
+      poster: "media/live/video-tutorial/10-membuat-sertifikat-dan-batasan-akses.webp"
+      duration: "92 detik"
+      width: 1920
+      height: 1080
+    - title: "Cara ubah data sertifikat"
+      url: "media/live/video-tutorial/12-cara-ubah-data-sertifikat.mp4"
+      poster: "media/live/video-tutorial/12-cara-ubah-data-sertifikat.webp"
+      duration: "65 detik"
+      width: 1860
+      height: 1064
   tags:
     - "Panduan pengajar"
     - "Sertifikat"

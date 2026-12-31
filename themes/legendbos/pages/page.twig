@@ -47,6 +47,20 @@
 		{% endif %}
 	</header>
 
+	{% if meta.videos is defined and meta.videos %}
+		{% for video in meta.videos %}
+			<figure class="lb-video">
+				{% if video.title %}
+					<figcaption class="lb-video__caption">Video tutorial: {{ video.title }}{% if video.duration %} &middot; {{ video.duration }}{% endif %}</figcaption>
+				{% endif %}
+				<video controls preload="metadata" playsinline width="{{ video.width|default(1920) }}" height="{{ video.height|default(1080) }}"{% if video.poster %} poster="{{ base_url }}/{{ video.poster }}"{% endif %}>
+					<source src="{{ base_url }}/{{ video.url }}" type="video/mp4">
+					Browser Anda tidak dapat memutar video ini. <a href="{{ base_url }}/{{ video.url }}">Unduh video</a>.
+				</video>
+			</figure>
+		{% endfor %}
+	{% endif %}
+
 	<div class="lb-content">
 		{{ content|replace({'→': '<span class="lb-inline-arrow" role="img" aria-label="lalu"></span>'})|raw }}
 	</div>
@@ -108,7 +122,7 @@
 			{% elseif meta.created %}
 				Dibuat {{ meta.created|date('d.m.Y') }}
 			{% else %}
-				Update terakhir 3 Desember 2026
+				Update terakhir 31 Desember 2026
 			{% endif %}
 		</span>
 	</footer>
