@@ -47,6 +47,15 @@
 		{% endif %}
 	</header>
 
+	{% if meta.video_url %}
+		<figure class="lb-video">
+			<video controls preload="metadata" playsinline width="{{ meta.video_width|default(1920) }}" height="{{ meta.video_height|default(1080) }}"{% if meta.video_poster %} poster="{{ base_url }}/{{ meta.video_poster }}"{% endif %}>
+				<source src="{{ base_url }}/{{ meta.video_url }}" type="video/mp4">
+				Browser Anda tidak dapat memutar video ini. <a href="{{ base_url }}/{{ meta.video_url }}">Unduh video</a>.
+			</video>
+		</figure>
+	{% endif %}
+
 	<div class="lb-content">
 		{{ content|replace({'→': '<span class="lb-inline-arrow" role="img" aria-label="lalu"></span>'})|raw }}
 	</div>
@@ -108,7 +117,7 @@
 			{% elseif meta.created %}
 				Dibuat {{ meta.created|date('d.m.Y') }}
 			{% else %}
-				Update terakhir 3 Desember 2026
+				Update terakhir 31 Desember 2026
 			{% endif %}
 		</span>
 	</footer>

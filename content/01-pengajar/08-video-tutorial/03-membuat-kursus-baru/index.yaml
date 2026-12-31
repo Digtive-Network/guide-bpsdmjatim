@@ -1,0 +1,22 @@
+meta:
+  pageid: "558b2954654c6ae8"
+  navtitle: "Membuat kursus baru"
+  title: "Membuat kursus baru"
+  description: "Cara mengisi formulir kursus baru, memilih kategori, lalu membuka kursus yang baru dibuat."
+  heroeyebrow: "Video 03"
+  owner: admin
+  author: 'BPSDM Provinsi Jawa Timur'
+  modified: "2026-12-31"
+  created: "2026-12-31"
+  time: "05-00-00"
+  hide: false
+  noindex: false
+  contains: ""
+  template: ''
+  video_url: "media/live/video-tutorial/03-membuat-kursus-baru.mp4"
+  video_poster: "media/live/video-tutorial/03-membuat-kursus-baru.webp"
+  video_width: 1920
+  video_height: 1080
+  tags:
+    - "Panduan pengajar"
+    - "Menyiapkan kursus"

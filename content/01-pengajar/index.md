@@ -8,6 +8,7 @@ Panduan ini membantu pengajar, widyaiswara, fasilitator, dan narasumber menjalan
 2. **Sedang menyiapkan kelas?** Buka [Kursus](/pengajar/kursus) untuk menyalakan mode edit dan menyusun topik.
 3. **Sudah ada tugas atau kuis?** Buka [Penilaian](/pengajar/penilaian) untuk menilai dan memeriksa buku nilai.
 4. **Butuh rekap kelas?** Buka [Laporan](/pengajar/laporan) untuk memantau aktivitas dan menyiapkan kelulusan.
+5. **Ingin melihat alurnya?** Tonton [Video tutorial membuat kursus](/pengajar/video-tutorial) untuk mengikuti dua belas langkah membuat kursus dari awal.
 
 ! **Akun contoh.** Tangkapan layar memakai akun uji **Trainer Pengajar**. Nama, email, dan nilai pada gambar adalah data contoh, bukan data peserta asli.
 

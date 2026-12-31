@@ -1,0 +1,22 @@
+meta:
+  pageid: "87fd7c5ce9630ee6"
+  navtitle: "Membuka halaman kelola kursus"
+  title: "Membuka halaman kelola kursus"
+  description: "Cara membuka halaman Kelola Kursus dari menu Legend Bos dan mengenali tab kategori serta daftar kursus."
+  heroeyebrow: "Video 01"
+  owner: admin
+  author: 'BPSDM Provinsi Jawa Timur'
+  modified: "2026-12-31"
+  created: "2026-12-31"
+  time: "05-00-00"
+  hide: false
+  noindex: false
+  contains: ""
+  template: ''
+  video_url: "media/live/video-tutorial/01-membuka-halaman-kelola-kursus.mp4"
+  video_poster: "media/live/video-tutorial/01-membuka-halaman-kelola-kursus.webp"
+  video_width: 1920
+  video_height: 1080
+  tags:
+    - "Panduan pengajar"
+    - "Memulai"

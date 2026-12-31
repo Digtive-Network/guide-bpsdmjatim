@@ -1,0 +1,22 @@
+meta:
+  pageid: "1c2ce56294855720"
+  navtitle: "Membuat sertifikat dan batasan akses"
+  title: "Membuat sertifikat dan batasan akses"
+  description: "Cara membuat sertifikat kustom, memilih template, dan mengatur kriteria serta batasan akses aktivitas."
+  heroeyebrow: "Video 10"
+  owner: admin
+  author: 'BPSDM Provinsi Jawa Timur'
+  modified: "2026-12-31"
+  created: "2026-12-31"
+  time: "05-00-00"
+  hide: false
+  noindex: false
+  contains: ""
+  template: ''
+  video_url: "media/live/video-tutorial/10-membuat-sertifikat-dan-batasan-akses.mp4"
+  video_poster: "media/live/video-tutorial/10-membuat-sertifikat-dan-batasan-akses.webp"
+  video_width: 1920
+  video_height: 1080
+  tags:
+    - "Panduan pengajar"
+    - "Sertifikat"

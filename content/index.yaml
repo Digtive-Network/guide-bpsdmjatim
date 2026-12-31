@@ -6,7 +6,7 @@ meta:
   heroeyebrow: 'Pilih peran Anda'
   owner: admin
   author: 'BPSDM Provinsi Jawa Timur'
-  modified: '2026-12-01'
+  modified: '2026-12-31'
   created: '2026-12-01'
   time: 04-30-00
   hide: false
@@ -16,4 +16,4 @@ meta:
   tags:
     - Pelajar
     - Pengajar
-    - 'Update terakhir 3 Desember 2026'
+    - 'Update terakhir 31 Desember 2026'
