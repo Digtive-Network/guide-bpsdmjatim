@@ -517,6 +517,15 @@ a.lb-pill:hover {
 	padding: 0;
 }
 
+.lb-video__caption {
+	display: block;
+	margin: 0 0 10px;
+	color: var(--lb-navy);
+	font-size: 0.88rem;
+	font-weight: 800;
+	line-height: 1.4;
+}
+
 .lb-video video {
 	display: block;
 	width: 100%;

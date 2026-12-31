@@ -47,13 +47,18 @@
 		{% endif %}
 	</header>
 
-	{% if meta.video_url %}
-		<figure class="lb-video">
-			<video controls preload="metadata" playsinline width="{{ meta.video_width|default(1920) }}" height="{{ meta.video_height|default(1080) }}"{% if meta.video_poster %} poster="{{ base_url }}/{{ meta.video_poster }}"{% endif %}>
-				<source src="{{ base_url }}/{{ meta.video_url }}" type="video/mp4">
-				Browser Anda tidak dapat memutar video ini. <a href="{{ base_url }}/{{ meta.video_url }}">Unduh video</a>.
-			</video>
-		</figure>
+	{% if meta.videos is defined and meta.videos %}
+		{% for video in meta.videos %}
+			<figure class="lb-video">
+				{% if video.title %}
+					<figcaption class="lb-video__caption">Video tutorial: {{ video.title }}{% if video.duration %} &middot; {{ video.duration }}{% endif %}</figcaption>
+				{% endif %}
+				<video controls preload="metadata" playsinline width="{{ video.width|default(1920) }}" height="{{ video.height|default(1080) }}"{% if video.poster %} poster="{{ base_url }}/{{ video.poster }}"{% endif %}>
+					<source src="{{ base_url }}/{{ video.url }}" type="video/mp4">
+					Browser Anda tidak dapat memutar video ini. <a href="{{ base_url }}/{{ video.url }}">Unduh video</a>.
+				</video>
+			</figure>
+		{% endfor %}
 	{% endif %}
 
 	<div class="lb-content">
